@@ -1,0 +1,102 @@
+it<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="Create a polished resume from the details you provide." />
+  <title>AI Resume Studio — Create your resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="motion.css" />
+  <link rel="stylesheet" href="generator.css" />
+  <link rel="stylesheet" href="generator-detail.css" />
+  <link rel="stylesheet" href="bright-theme.css" />
+  <link rel="stylesheet" href="contrast-theme.css" />
+  <link rel="stylesheet" href="resume-3d.css" />
+  <link rel="stylesheet" href="paper-stack-3d.css" />
+  <link rel="stylesheet" href="constellation-3d.css" />
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <main>
+    <section class="intro" id="intro" aria-label="AI Resume Studio visiting card">
+      <div class="intro-glow"></div>
+      <div class="intro-top"><span class="status-dot"></span> AI RESUME STUDIO <span class="intro-year">YOUR STORY, BEAUTIFULLY TOLD</span></div>
+      <button class="business-card" id="business-card" aria-label="Open AI Resume Studio" type="button">
+        <span class="card-shine"></span>
+        <span class="card-top"><span class="monogram" id="monogram">AI</span><span class="card-brand">RESUME STUDIO / PERSONAL EDITION</span></span>
+        <span class="card-main">
+          <span class="avatar-wrap"><span class="avatar-mark" aria-hidden="true">A</span><span class="avatar-ring"></span></span>
+          <span class="card-person"><span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><strong>AI Resume Studio</strong><span>Turn your experience into your story.</span></span>
+        </span>
+        <span class="card-bottom"><span class="card-contact"><span>PRIVATE · EDITABLE · YOURS</span><span>Thoughtfully made from your details</span></span><span class="qr" aria-hidden="true"><i></i></span></span>
+        <span class="card-prompt"><span class="prompt-line"></span> TOUCH TO CREATE YOUR RESUME <span class="prompt-line"></span></span>
+      </button>
+      <div class="intro-foot"><span>A MORE THOUGHTFUL WAY TO APPLY</span><span class="scroll-cue">OPEN YOUR STUDIO <b>↓</b></span><span>MADE FOR YOUR NEXT CHAPTER</span></div>
+    </section>
+
+    <div class="portfolio" id="portfolio" aria-hidden="true">
+      <header class="site-header">
+        <a class="wordmark" href="#builder"><span class="wordmark-icon">A</span><span>AI Resume Studio</span></a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+        <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+          <a href="#builder">Your details</a><a href="#preview">Preview</a><a href="#how-it-works">How it works</a><a href="#builder" class="nav-contact">Create resume <span>↗</span></a>
+        </nav>
+      </header>
+      <button class="back-card" id="back-card" type="button"><span>↶</span> BACK TO CARD</button>
+
+      <section class="builder-hero section-shell" id="builder">
+        <div class="section-label"><span>01</span> YOUR NEXT CHAPTER</div>
+        <div class="builder-intro"><div><div class="eyebrow hero-eyebrow"><span class="status-dot"></span> A MORE THOUGHTFUL WAY TO APPLY</div><h1>Your experience,<br /><em>beautifully told.</em></h1></div><p>Bring your real story. We’ll shape it into a clear, polished resume you can edit and make your own.</p><div class="resume-constellation" aria-hidden="true"><span class="constellation-orbit orbit-a"></span><span class="constellation-orbit orbit-b"></span><span class="constellation-orbit orbit-c"></span><span class="constellation-spark spark-a"></span><span class="constellation-spark spark-b"></span><span class="constellation-core"><i>R</i><b>✦</b></span></div></div>
+        <div class="generator-mode"><span class="mode-indicator"></span><span id="mode-label">LOCAL TEMPLATE MODE · NO AI SERVICE CONNECTED</span><span class="mode-help" id="mode-help">Local formatting works here; AI needs a configured service.</span></div>
+        <div class="builder-grid">
+          <form class="resume-form" id="resume-form">
+            <div class="form-section-heading"><span>01 / 02</span><h2>Your details</h2><p>Only information you provide will appear in your resume.</p></div>
+            <label class="field-label">Paste an existing resume <span>OPTIONAL</span><textarea id="paste-resume" rows="6" placeholder="Paste your resume here. Clear headings such as Summary, Experience, Education, Skills, Projects, and Certifications help us sort the details."></textarea></label>
+            <button class="text-link import-button" id="import-resume" type="button">Organize pasted details <span>↓</span></button>
+            <p class="field-hint" id="import-status" aria-live="polite">We’ll only organize the text you provide; nothing is added or assumed.</p>
+            <div class="field-grid">
+              <label class="field-label">Full name<input id="resume-name" name="name" autocomplete="name" required placeholder="Your full name" /></label>
+              <label class="field-label">Professional title<input id="resume-role" name="role" autocomplete="organization-title" placeholder="Role or profession" /></label>
+              <label class="field-label">Email<input id="resume-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" /></label>
+              <label class="field-label">Phone<input id="resume-phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number" /></label>
+              <label class="field-label field-wide">Location / links<input id="resume-location" name="location" placeholder="City, Country · LinkedIn · Portfolio" /></label>
+              <label class="field-label field-wide">Professional summary<textarea id="resume-summary" name="summary" rows="4" placeholder="A short introduction, using only your real experience and strengths."></textarea></label>
+              <label class="field-label field-wide">Work experience <span>ROLE, COMPANY, DATES, DETAILS</span><textarea id="resume-experience" name="experience" rows="6" placeholder="Senior Designer — Northstar Studio (2023–Present)&#10;Led brand and digital projects from concept through delivery."></textarea></label>
+              <label class="field-label field-wide">Education<textarea id="resume-education" name="education" rows="4" placeholder="Degree — Institution (Year)"></textarea></label>
+              <label class="field-label field-wide">Skills<textarea id="resume-skills" name="skills" rows="3" placeholder="Add skills you can confidently support with your experience."></textarea></label>
+              <label class="field-label field-wide">Projects<textarea id="resume-projects" name="projects" rows="4" placeholder="Project name — what you did, outcome, and tools used (if known)."></textarea></label>
+              <label class="field-label field-wide">Certifications<textarea id="resume-certifications" name="certifications" rows="3" placeholder="Certificate — Issuer (Year)"></textarea></label>
+            </div>
+            <div class="form-actions"><button class="button button-gold" type="submit">Generate resume <span>↗</span></button><button class="button button-quiet" id="clear-form" type="button">Clear details</button><button class="button button-quiet ai-button" id="generate-ai" type="button" disabled aria-describedby="mode-help" title="Configure an AI endpoint to enable this action">AI service not connected <span>✦</span></button></div>
+            <p class="form-note" id="form-status" aria-live="polite">Local template mode formats your details; it does not generate or verify facts.</p>
+          </form>
+
+          <section class="resume-preview-panel" id="preview" aria-labelledby="preview-heading">
+            <div class="preview-toolbar"><div><span class="preview-kicker">02 / 02 · LIVE PREVIEW</span><h2 id="preview-heading">Your resume</h2></div><span class="edit-hint">Click the text to edit</span></div>
+            <div class="resume-stack"><article class="resume-paper" id="resume-preview" contenteditable="true" role="textbox" aria-label="Editable resume preview" aria-multiline="true" spellcheck="true">
+              <header class="resume-heading"><h2 id="preview-name">Your Name</h2><p id="preview-role">Your professional title</p><div class="resume-contact" id="preview-contact">Email · Phone · Location or links</div></header>
+              <section class="resume-block" id="preview-summary-block"><h3>Profile</h3><p id="preview-summary">Your professional summary will appear here.</p></section>
+              <section class="resume-block" id="preview-experience-block"><h3>Experience</h3><div id="preview-experience">Add your roles, employers, dates, and contributions.</div></section>
+              <section class="resume-block" id="preview-education-block"><h3>Education</h3><div id="preview-education">Add your education details.</div></section>
+              <section class="resume-block" id="preview-skills-block"><h3>Skills</h3><div id="preview-skills">Add your skills.</div></section>
+              <section class="resume-block" id="preview-projects-block"><h3>Projects</h3><div id="preview-projects">Add your projects.</div></section>
+              <section class="resume-block" id="preview-certifications-block"><h3>Certifications</h3><div id="preview-certifications">Add your certifications.</div></section>
+            </article></div>
+            <div class="preview-actions"><button class="button button-gold" id="copy-resume" type="button">Copy resume <span>▣</span></button><button class="button button-quiet" id="download-resume" type="button">Download resume <span>↓</span></button></div>
+            <p class="field-hint" id="preview-status" aria-live="polite">Edit the preview directly, or update your details and generate it again.</p>
+          </section>
+        </div>
+      </section>
+
+      <section class="how-it-works section-shell" id="how-it-works"><div class="section-label"><span>02</span> SIMPLE BY DESIGN</div><div class="how-grid"><h2>Your story.<br /><em>Your say.</em></h2><div class="how-steps"><article><span>01</span><div><h3>Bring your details</h3><p>Type into the form or paste an existing resume to organize its sections.</p></div></article><article><span>02</span><div><h3>Shape the layout</h3><p>Generate a clean resume, then edit the live preview to make it sound like you.</p></div></article><article><span>03</span><div><h3>Take it with you</h3><p>Copy the text or download a print-ready HTML file you can save as PDF.</p></div></article></div></div><p class="privacy-note">Your resume is processed locally in this browser unless you connect your own AI endpoint in config.js.</p></section>
+      <footer class="site-footer"><a class="wordmark" href="#builder"><span class="wordmark-icon">A</span><span>AI Resume Studio</span></a><span>YOUR STORY · YOUR DETAILS · <span id="footer-year"></span></span><a href="#builder">BACK TO TOP ↑</a></footer>
+    </div>
+  </main>
+</body>
+</html>

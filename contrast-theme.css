@@ -1,0 +1,8 @@
+:root{--gold:#805b1f;--gold2:#63450f;--text:#15263b;--muted:#4d5a6c}
+.button-gold{background:linear-gradient(120deg,#1d4169,#12304f);color:#fff;box-shadow:0 6px 20px rgba(18,48,79,.18)}.button-gold:hover{background:linear-gradient(120deg,#254d79,#17385d);box-shadow:0 9px 26px rgba(18,48,79,.28)}
+.section-label,.section-label>span:first-child,.section-note,.intro-top,.intro-foot,.card-prompt,.card-brand,.card-person .eyebrow,.generator-mode,.mode-help,.form-section-heading>span,.preview-kicker,.field-label>span,.import-button,.timeline-date,.project-category,.cert-card small,.cert-card::after,.email-link,.site-footer>a:last-child,.skill-card small{color:#63450f}
+.hero-lede,.about-copy p,.skills-heading>p,.projects-heading>p,.cert-heading>p,.contact-copy>p,.skill-card p,.timeline-item p,.cert-card p,.builder-intro>p,.form-section-heading p,.field-hint,.form-note,.how-steps p,.mode-help,.edit-hint{color:#4d5a6c}
+.contact-form input::placeholder,.contact-form textarea::placeholder,.field-label input::placeholder,.field-label textarea::placeholder{color:#697588}
+.skill-track{background:#cbd1d9}.skill-fill{background:linear-gradient(90deg,#765216,#b28636)}.project-image img{filter:brightness(.86) saturate(.72)}
+.generator-mode{color:#63450f;background:rgba(128,91,31,.08);border-color:rgba(99,69,15,.28)}.mode-indicator{background:#587b5b;box-shadow:0 0 0 2px rgba(88,123,91,.2)}.mode-indicator.connected{background:#286b3a;box-shadow:0 0 0 2px rgba(40,107,58,.18)}
+.resume-paper{border:1px solid #d6d0c4}.resume-heading>p,.resume-block h3{color:#63450f}

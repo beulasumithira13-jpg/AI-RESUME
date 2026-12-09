@@ -1,0 +1,1 @@
+.avatar-mark{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 30% 25%,#403729,#191714 68%);color:var(--gold2);font:28px var(--serif)}.mode-indicator.connected{background:#98a882;box-shadow:0 0 8px #98a882}.ai-button:disabled{opacity:.6;cursor:wait}
